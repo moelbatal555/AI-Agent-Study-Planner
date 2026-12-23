@@ -1,0 +1,12 @@
+langchain>=1.0,<2
+langchain-groq
+langchain-huggingface
+langchain-chroma
+langchain-text-splitters
+langchain-mcp-adapters
+mcp<2
+sentence-transformers
+pypdf
+pydantic>=2
+python-dotenv
+streamlit
